@@ -10,10 +10,17 @@ see also [[Nadoka: IRC Client Server Program - nadokaさんとあそぼう|http:
 
 ### リリース版
 
+* 0.7.7以降: https://github.com/nadoka/nadoka/downloads
 * 0.7.1以降: http://rubyforge.org/projects/nadoka/
 * 0.7.0以前: [[nadoka download|http://www.atdot.net/nadoka/#i-2]]
 
-### Subversionによる最新版の入手
+### gitによる最新版の入手
+
+こんなふうなコマンドで取得できます。
+
+ git clone git://github.com/nadoka/nadoka.git
+
+### Subversionによる旧版の入手
 
 こんなふうなコマンドで取得できます。
 
@@ -29,7 +36,9 @@ see also [[Nadoka: IRC Client Server Program - nadokaさんとあそぼう|http:
 
 ## ML について
 
-メーリングリストがあります。
+メーリングリストがありました。(現在は消滅しているようです。)
+
+ML の代わりに https://github.com/nadoka/nadoka/issues や github の RSS を使ってください。
 
 ### nadoka ML
 
