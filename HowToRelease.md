@@ -76,6 +76,6 @@
   * 「Preserve my pre-formatted text」にチェックを入れる
 * ruby-list にリリースアナウンスを出す。
   * 事前にIRCで確認してもらう。
-  * 過去のアナウンスを参考にする: [[ruby-list:46237]], [[ruby-list:46401]]
+  * 過去のアナウンスを参考にする: [ruby-list:46237], [ruby-list:46401]
 * trunk/ChangeLog に released と書く。
 * ndk/version.rb を変更する。
