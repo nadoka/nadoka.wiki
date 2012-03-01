@@ -1,6 +1,6 @@
 # リリース手順
 
-## gem 化後
+## gem 化後 (v0.8.0 以降)
 
 ### リリース前動作確認
 * edit ndk/version.rb
@@ -33,7 +33,7 @@
   * この方法だとマージコミットがまとまってしまう?
 * git svn dcommit
 
-## github にアップロードしていた時
+## github にアップロードしていた時 (0.7.7 から 0.7.9)
 
 * git tag v0.7.8 -a -m 'nadoka 0.7.8'
 * git tag -l
@@ -50,7 +50,7 @@
 * https://github.com/nadoka/nadoka/downloads からアップロード
 * ndk/version.rb を更新
 
-## rubyforge 時代
+## rubyforge 時代 (0.7.1 から 0.7.6)
 
 * svn export svn+ssh://rubyforge.org/var/svn/nadoka/trunk nadoka-0.7.5
 * tar --owner=root --group=root -zcvf nadoka-0.7.5.tar.gz nadoka-0.7.5
