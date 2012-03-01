@@ -1,3 +1,5 @@
+# リリースノート
+
 * [[リリース手順|HowToRelease]]
 
 * [[ReleaseNote-0.8.0]]
