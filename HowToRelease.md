@@ -2,34 +2,36 @@
 
 ## gem 化後
 
-* リリース前動作確認
-  * edit ndk/version.rb
-  * rake build
-  * check pkg/nadoka-*.gem
-  * rake install
-  * cp nadokarc /tmp
-  * pushd /tmp && nadoka -d -r nadokarc
-  * popd
-  * gem uninstall nadoka
+### リリース前動作確認
+* edit ndk/version.rb
+* rake build
+* check pkg/nadoka-*.gem
+* rake install
+* cp nadokarc /tmp
+* pushd /tmp && nadoka -d -r nadokarc
+* popd
+* gem uninstall nadoka
 
-* リリース作業
-  * gem push (gemファイルの指定はしない) であらかじめ ~/.gem/credentials を作成しておく。 (rubygems.org のアカウントは rubyforge.org のアカウントも使えるので、それでサインインした。)
-  * rake release
-    * bundler 1.0.22 では以下の動作をしていた。
-    * v0.8.0 のタグがうたれて git push と git push --tags で送られる。
-    * rubygems.org に gem push される。
-    * 途中で失敗するとタグを削除していた。
-  * リリースアナウンスを ruby-list に送る。
-  * ndk/version.rb を更新する。
-* rubyforge.org の svn にも反映
-  * 前提
-    * git svn clone -s svn+ssh://rubyforge.org/var/svn/nadoka で作成したディレクトリに
-    * git remote add nadoka git://github.com/nadoka/nadoka.git で nadoka という remote を作成している
-  * git svn rebase --fetch-all
-  * git pull nadoka
-  * git merge --no-ff v0.8.0
-    * この方法だとマージコミットがまとまってしまう?
-  * git svn dcommit
+### リリース作業
+* gem push (gemファイルの指定はしない) であらかじめ ~/.gem/credentials を作成しておく。
+  * rubygems.org のアカウントは rubyforge.org のアカウントも使えるので、それでサインインした。
+* rake release
+  * bundler 1.0.22 では以下の動作をしていた。
+  * v0.8.0 のタグがうたれて git push と git push --tags で送られる。
+  * rubygems.org に gem push される。
+  * 途中で失敗するとタグを削除していた。
+* リリースアナウンスを ruby-list に送る。
+* ndk/version.rb を更新する。
+
+### rubyforge.org の svn にも反映
+* 前提
+  * git svn clone -s svn+ssh://rubyforge.org/var/svn/nadoka で作成したディレクトリに
+  * git remote add nadoka git://github.com/nadoka/nadoka.git で nadoka という remote を作成している
+* git svn rebase --fetch-all
+* git pull nadoka
+* git merge --no-ff v0.8.0
+  * この方法だとマージコミットがまとまってしまう?
+* git svn dcommit
 
 ## github にアップロードしていた時
 
