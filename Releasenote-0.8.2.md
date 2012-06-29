@@ -29,4 +29,4 @@ ruby 1.8.7 の通常のメンテナンスが今月で終了するため、
 http://www.ruby-lang.org/ja/news/2011/10/07/plans-for-1-8-7/
 http://www.ruby-lang.org/en/news/2011/10/06/plans-for-1-8-7/
 
-1.8.x 対応を終了する場合はバージョンを 0.9 系に上げる予定です。
+ruby 1.8.x 対応を終了する場合はバージョンを 0.9 系に上げる予定です。
