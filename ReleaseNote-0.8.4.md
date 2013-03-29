@@ -7,6 +7,12 @@ https://github.com/nadoka/nadoka/tags
 
 主な変更点は以下の通りです。
 
+## 非互換
+
+TitleBot の機能変更に伴い `:nkf` オプションのデフォルト値を変更しました。
+`--numchar-input` を含む設定をしている場合は `--numchar-input` を削除してください。
+残ったままでも致命的な問題はありませんが、たとえば `&#38;#38;` が二重に処理されて `&` になるということがおきます。
+
 ## 変更点
 
 * sslのnadokaにnon-sslの接続がくるとnadokaごとこけるので、その対策。
@@ -18,4 +24,5 @@ https://github.com/nadoka/nadoka/tags
   euc-jp 系は NKF で変換されるようになりました。
 * TitleBot: 数値文字参照がデコードされるようになりました。
   (さらに WAVE DASH は FULLWIDTH TILDE に変換されます。)
+* TitleBot: 上記の変更に伴い、 `:nkf` オプションのデフォルト値から `--numchar-input` を削除しました。
 * TwitterBot: 文字実体参照がデコードされるようになりました。
