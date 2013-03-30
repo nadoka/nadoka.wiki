@@ -28,3 +28,4 @@ TitleBot の機能変更に伴い `:nkf` オプションのデフォルト値を
 * TitleBot: さらに WAVE DASH は FULLWIDTH TILDE に変換されるようになりました。
 * TitleBot: 上記の変更に伴い、 `:nkf` オプションのデフォルト値から `--numchar-input` を削除しました。
 * TwitterBot: 文字実体参照がデコードされるようになりました。
+* TitleBot: Open Graph protocol の `og:title` をサポートしました。
