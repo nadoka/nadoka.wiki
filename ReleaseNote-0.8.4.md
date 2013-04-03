@@ -29,3 +29,6 @@ TitleBot の機能変更に伴い `:nkf` オプションのデフォルト値を
 * TitleBot: 上記の変更に伴い、 `:nkf` オプションのデフォルト値から `--numchar-input` を削除しました。
 * TwitterBot: 文字実体参照がデコードされるようになりました。
 * TitleBot: Open Graph protocol の `og:title` をサポートしました。
+* TenkiBot: お天気Webサービス（Livedoor Weather Web Service / LWWS） http://weather.livedoor.com/weather_hacks/webservice が
+  RSS形式での情報提供を終了したため( http://weather.livedoor.com/help/restapi_close )、
+  JSON形式を使うように変更しました。
