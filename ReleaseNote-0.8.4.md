@@ -32,4 +32,4 @@ TitleBot の機能変更に伴い `:nkf` オプションのデフォルト値を
 * TenkiBot: [お天気Webサービス（Livedoor Weather Web Service / LWWS）](http://weather.livedoor.com/weather_hacks/webservice)が
   [RSS形式での情報提供を終了](http://weather.livedoor.com/help/restapi_close)したため、
   JSON形式を使うように変更しました。
-* TitleBot: canonical link (`<link rel="canonical" href="...">`) をサポートしました。
+* TitleBot: `<link rel="canonical" href="...">` をサポートしました。
