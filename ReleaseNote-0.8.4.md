@@ -33,3 +33,4 @@ TitleBot の機能変更に伴い `:nkf` オプションのデフォルト値を
   [RSS形式での情報提供を終了](http://weather.livedoor.com/help/restapi_close)したため、
   JSON形式を使うように変更しました。
 * TitleBot: `<link rel="canonical" href="...">` をサポートしました。
+* GithubIssuesBot: github の issues の更新を通知する bot を追加しました。
