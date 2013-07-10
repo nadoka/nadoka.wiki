@@ -18,3 +18,6 @@ https://github.com/nadoka/nadoka/tags
 * TitleBot: slashdot.jp の story の URL も短縮するようにしました。
 * TitleBot: iconv がない場合は encode を使うようにしました。(ruby 2.0.0 対応のため)
 * GoogleBot: Google 側の HTML の変更で電卓機能が一部使えなくなっていたのを修正しました。
+* GithubIssuesBot: User-Agent が必須になっていたので追加しました。
+  http://developer.github.com/v3/#user-agent-required
+* GithubIssuesBot: その他、例外発生時のメッセージを改善しました。
