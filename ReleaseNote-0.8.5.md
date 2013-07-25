@@ -21,3 +21,5 @@ https://github.com/nadoka/nadoka/tags
 * GithubIssuesBot: User-Agent が必須になっていたので追加しました。
   http://developer.github.com/v3/#user-agent-required
 * GithubIssuesBot: 例外発生時のメッセージを改善しました。
+* .travis.yml, check-syntax.rb: Travis CI で ruby -c ぐらいは ruby 1.8.7,1.9.3,2.0.0 のすべてで問題が無いことをチェックするようにしました。
+* README.md: Build Status などを追加しました。
