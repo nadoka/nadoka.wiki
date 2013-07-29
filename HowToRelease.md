@@ -22,6 +22,8 @@
   * 途中で失敗するとタグを削除していた。
 * リリースアナウンスを ruby-list に送る。
 * ndk/version.rb を更新する。
+* git push
+* Wiki に次のバージョンのリリースノートのひな形を用意する。
 
 ### rubyforge.org の svn にも反映
 * 前提
