@@ -20,6 +20,7 @@
   * v0.8.0 のタグがうたれて git push と git push --tags で送られる。
   * rubygems.org に gem push される。
   * 途中で失敗するとタグを削除していた。
+* https://github.com/nadoka/nadoka/tags から Add release notes で wiki にリンクする。
 * リリースアナウンスを ruby-list に送る。
 * ndk/version.rb を更新する。
 * git push
