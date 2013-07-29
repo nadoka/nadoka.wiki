@@ -4,6 +4,7 @@
 
 * [[リリース手順|HowToRelease]]
 
+* [[ReleaseNote-0.8.6]]
 * [[ReleaseNote-0.8.5]]
 * [[ReleaseNote-0.8.4]]
 * [[ReleaseNote-0.8.3]]
