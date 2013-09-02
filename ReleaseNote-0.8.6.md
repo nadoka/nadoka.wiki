@@ -9,4 +9,6 @@ https://github.com/nadoka/nadoka/releases
 
 ## 変更点
 
-* ...
+* TitleBot: twitter は permalink-tweet の中の tweet-text だけ見るようにしました。
+  (他のツイートへのリプライのときに一番上のツイートが出ていたのを修正しました。)
+* ...ここに追加...
