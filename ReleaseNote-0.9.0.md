@@ -9,4 +9,5 @@ https://github.com/nadoka/nadoka/tags
 
 ## 変更点
 
+* TitleBot: nbsp (U+00A0) を半角スペース (U+0020) に置き換えるようにしました。
 * ...この上に追加...
