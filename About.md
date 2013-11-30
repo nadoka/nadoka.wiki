@@ -10,6 +10,7 @@ see also [[Nadoka: IRC Client Server Program - nadokaさんとあそぼう|http:
 
 ### リリース版
 
+* 0.8.0以降: http://rubygems.org/gems/nadoka または https://github.com/nadoka/nadoka/releases
 * 0.7.7以降: https://github.com/nadoka/nadoka/downloads
 * 0.7.1以降: http://rubyforge.org/projects/nadoka/
 * 0.7.0以前: [[nadoka download|http://www.atdot.net/nadoka/#i-2]]
