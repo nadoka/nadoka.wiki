@@ -10,5 +10,5 @@ https://github.com/nadoka/nadoka/tags
 ## 変更点
 
 * TitleBot: nbsp (U+00A0) を半角スペース (U+0020) に置き換えるようにしました。
-* TitleBot: nokogiri の入っている環境で `og:title` が複数存在するページで最初だけにする処理がうまく動いていなかったのを修正しました。
+* TitleBot: nokogiri の入っている環境で `og:title` が複数存在するページで1個目だけとってくる処理がうまく動いていなかったのを修正しました。
 * ...この上に追加...
