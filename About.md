@@ -2,7 +2,7 @@
 
 要するに madoka clone on Ruby です。
 
-Ruby 1.8.1 以上推奨です。
+Ruby 1.9.3 以上推奨です。
 
 see also [[Nadoka: IRC Client Server Program - nadokaさんとあそぼう|http://www.atdot.net/nadoka/nadoka.ja.html]]
 
@@ -27,6 +27,8 @@ see also [[Nadoka: IRC Client Server Program - nadokaさんとあそぼう|http:
 
  svn co http://nadoka.rubyforge.org/svn/trunk nadoka-trunk
 
+rubyforge のサービス終了後は使えません。
+
 #### 古いリポジトリからのものを更新
 
 すでに古いリポジトリ(www.atdot.net)から取り出している場合は、
@@ -34,6 +36,7 @@ see also [[Nadoka: IRC Client Server Program - nadokaさんとあそぼう|http:
  svn switch --relocate http://www.atdot.net/svn/nadoka http://nadoka.rubyforge.org/svn
 
 で新しいレポジトリに切り換えられます。
+rubyforge のサービス終了後は使えません。
 
 ## ML について
 
@@ -43,12 +46,12 @@ ML の代わりに https://github.com/nadoka/nadoka/issues や github の RSS �
 
 ### nadoka ML
 
-nadoka@quickml.atdot.net です。
-(消滅中?)
+nadoka@quickml.atdot.net でした。
+(消滅中)
 
 ### nadoka-diff ML
 
-nadoka-diff@quickml.atdot.net です。
-(消滅中?)
+nadoka-diff@quickml.atdot.net でした。
+(消滅中)
 
-ソースの変更、およびこの Wiki の変更が通知されます。
+ソースの変更、およびこの Wiki の変更が通知されていました。
