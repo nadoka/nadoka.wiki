@@ -32,4 +32,3 @@ ruby 2.1.0 以降を推奨します。
 * TitleBot: github で iso-2022-jp に変換する時に化ける文字を除去していた処理が不要になったので、削除しました。
 * `265,RPL_LOCALUSERS 266,RPL_GLOBALUSERS` を追加しました。
 * TitleBot: nokogiri が有効な時に空の `og:title` を無視できていなかったのを修正しました。
-* ...この上に追加...
