@@ -12,7 +12,7 @@
 * check pkg/nadoka-*.gem
 * rake install
 * cp nadokarc /tmp
-* pushd /tmp && nadoka -d -r nadokarc
+* pushd /tmp && nadoka -d -r /tmp/nadokarc
 * popd
 * gem uninstall nadoka
 
