@@ -9,4 +9,7 @@ https://github.com/nadoka/nadoka/tags
 
 ## 変更点
 
-* ...この上に追加...
+* TitleBot: 出力の調整
+* README.md: バッジの更新
+* .travis.yml: ruby 2.1 と 2.2 対応
+* GoogleBot: google calc が動かなくなっていたのを調整
