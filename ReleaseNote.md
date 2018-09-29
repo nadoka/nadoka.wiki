@@ -3,6 +3,7 @@
 リリース直前にまとめるのは大変なので出来るだけ事前に書いておく。
 
 * [[リリース手順|HowToRelease]]
+* [[ReleaseNote-0.9.3]]
 * [[ReleaseNote-0.9.2]]
 * [[ReleaseNote-0.9.1]]
 * [[ReleaseNote-0.9.0]]
