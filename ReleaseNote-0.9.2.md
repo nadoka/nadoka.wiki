@@ -5,8 +5,8 @@ IRC Client Server Program である nadoka さんの 0.9.2 をリリースしま
 https://github.com/nadoka/nadoka/tags
 からダウンロードできます。
 
-主な変更点は以下の通りです。
+変更点は以下の通りです。
 
 ## 変更点
 
-* ...この上に追加...
+<https://github.com/nadoka/nadoka/compare/v0.9.1...v0.9.2> を参照してください。
