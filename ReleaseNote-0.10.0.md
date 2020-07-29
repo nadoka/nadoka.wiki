@@ -1,4 +1,4 @@
-IRC Client Server Program である nadoka さんの 0.9.3 をリリースしました。
+IRC Client Server Program である nadoka さんの 0.10.0 をリリースしました。
 
 今回も gem install nadoka でインストールできます。
 アーカイブ形式のリリースは
